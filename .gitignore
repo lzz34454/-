@@ -1,0 +1,8 @@
+config.json
+history_*.txt
+error_log.txt
+plan_beginner.json
+plan_work.json
+plan_review.json
+__pycache__/
+*.pyc
